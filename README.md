@@ -137,6 +137,6 @@ The shared CSS and helper files were compared with Bible Wayfinder `main` at `48
 That checkout has no `directory.css`. This app keeps only its map-cover additions there.
 See [the control comparison](docs/control-comparison.md) for the full control inventory.
 
-## Optional analytics
+## Analytics
 
-The consent-gated analytics source is in the hub repository at viewer/analytics.js. Run npm run sync-analytics there to update all copies. Keep the loader in each HTML page. Analytics choices lets visitors accept, decline, or withdraw. Only broad site sections are reported, not chapter or search state. See the hub README for privacy settings and verification instructions.
+The analytics source is in the hub repository at viewer/analytics.js. Run npm run sync-analytics there to update all copies. Keep the loader in each HTML page. Analytics is on by default, and browsers with a European time zone are asked first. Analytics choices lets visitors accept, decline, or withdraw, and a decline stays saved. Only broad site sections are reported, not chapter or search state. See the hub README for privacy settings and verification instructions.
